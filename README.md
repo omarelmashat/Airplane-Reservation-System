@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Airline Reservation System
 
 CSE 331s/339s Advanced Computer Programming, Fall 2026: Object-Oriented Programming project (JavaFX, JUnit 5).
@@ -40,3 +41,6 @@ ui (JavaFX views)  ->  controller  ->  service  ->  model
 * **Unit tests (bonus):** `src/test/java`: fares, sorting, payments, booking rules, rollback, controllers.
 
 Team split and presentation plan: [`docs/TEAM_SECTIONS.md`](docs/TEAM_SECTIONS.md). UML: `docs/uml_model.png`, `docs/uml_app.png`.
+=======
+# Airplane-Reservation-System
+>>>>>>> 3268112ab3353c808f6681195ee15fca50d2a612
